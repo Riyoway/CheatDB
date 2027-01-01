@@ -1,6 +1,5 @@
 export const icon = (name: string, size = 18) => {
   const paths: Record<string, string> = {
-    database: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
     search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',
     arrow: '<path d="M5 12h14m-5-5 5 5-5 5"/>',
     chevron: '<path d="m6 9 6 6 6-6"/>',

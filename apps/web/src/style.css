@@ -51,6 +51,7 @@ code, pre, kbd { font-family: 'Commit Mono', monospace; }
 .nav-item > span { flex: 1; }
 .nav-item small { font-size: 10px; color: #717779; font-variant-numeric: tabular-nums; }
 .database-link { color: #ededed; }
+.database-icon { display: block; flex: none; }
 .resources { margin-top: auto; padding-top: 12px; }
 
 .workspace { margin-left: 216px; padding: 20px 24px 20px 32px; }

@@ -3,6 +3,7 @@ import '@fontsource/inter/latin-500.css';
 import '@fontsource/inter/latin-600.css';
 import '@fontsource/commit-mono/latin-400.css';
 import './style.css';
+import cheatDbIcon from './icon.svg';
 import { observeSelections, reveal, syncSelection, toggleDisclosure, updateDisclosure } from './motion';
 import { infiniteList } from './infinite-list';
 import { resourceContent } from './resources';
@@ -67,7 +68,7 @@ function shell() {
   app.innerHTML = `
     <aside class="sidebar">
       <a class="workspace-link" href="https://db.riyo.me/" aria-label="Riyo databases portal"><span class="workspace-avatar">R</span><span>Riyo databases</span><span class="workspace-arrow">${icon('external', 14)}</span></a>
-      <nav class="sidebar-home" aria-label="Database navigation"><a href="${base}" data-platform="" class="nav-item database-link">${icon('database', 17)}<span>CheatDB</span></a></nav>
+      <nav class="sidebar-home" aria-label="Database navigation"><a href="${base}" data-platform="" class="nav-item database-link"><img class="database-icon" src="${cheatDbIcon}" width="22" height="22" alt="" /><span>CheatDB</span></a></nav>
       <div class="sidebar-section"><p class="nav-label">Platforms</p><nav aria-label="Platforms" id="platform-nav"></nav></div>
       <nav class="sidebar-section resources" aria-label="Resources"><a href="${base}downloads/" data-resource="downloads">${icon('code', 17)}<span>Downloads</span></a><a href="${base}docs/" data-resource="docs">${icon('book', 16)}<span>Guide & documentation</span></a></nav>
     </aside>
